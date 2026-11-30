@@ -1,0 +1,20 @@
+# Configuración local y secretos
+.env
+config/*
+!config/LEEME.md
+# Datos que se crean al usar el servidor (solicitudes reales)
+/datos/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+# Lo que se arma (se rehace con herramientas/armar.py y publicar.py)
+/dist/
+# Python y entornos
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Registros y temporales
+*.log
+*.tmp

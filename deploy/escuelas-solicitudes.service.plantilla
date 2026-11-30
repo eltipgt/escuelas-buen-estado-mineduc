@@ -1,0 +1,15 @@
+# Servicio de usuario (systemd --user) del servidor de solicitudes de «Escuelas en buen estado».
+# deploy/instalar.sh --systemd lo llena (@RAIZ@ y @PYTHON@) y lo copia a ~/.config/systemd/user/.
+# Escucha en ESCUELAS_HOST:ESCUELAS_PUERTO (127.0.0.1:8813 por defecto); desde fuera se llega por nginx (nginx-escuelas.conf.plantilla).
+[Unit]
+Description=Escuelas en buen estado · servidor de solicitudes
+
+[Service]
+WorkingDirectory=@RAIZ@
+EnvironmentFile=-@RAIZ@/.env
+ExecStart=@PYTHON@ @RAIZ@/servidor/servidor_solicitudes.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

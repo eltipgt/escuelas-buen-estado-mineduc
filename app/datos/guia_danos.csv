@@ -1,0 +1,205 @@
+elemento_id,nivel,criterio
+R01,1,"Manchas o suciedad; lámina con óxido superficial, sin perforar."
+R01,2,Goteras pequeñas en época de lluvia; tornillos flojos; láminas con óxido avanzado.
+R01,3,Goteras que mojan el aula; láminas rotas o levantadas; estructura con óxido fuerte o madera podrida.
+R01,4,Estructura pandeada o con peligro de caer; láminas sueltas que el viento puede arrancar.
+R02,1,Óxido superficial o pintura desprendida en perfiles.
+R02,2,Óxido avanzado; tornillos o costaneras flojos.
+R02,3,"Perfiles doblados, corroídos o con piezas faltantes; la cubierta se mueve."
+R02,4,Estructura pandeada o con riesgo de caer.
+R03,1,Manchas leves de humedad.
+R03,2,Filtraciones en época de lluvia en algunos puntos.
+R03,3,Filtraciones que mojan el aula; grietas abiertas en la losa.
+R03,4,Hierro expuesto o desprendimientos de concreto en la losa.
+R04,1,Pintura desgastada.
+R04,2,Chapa dura o bisagras flojas; cuesta cerrarla.
+R04,3,No cierra o no tiene chapa; madera podrida o lámina rota.
+R04,4,Puerta a punto de caer o que no abre y bloquea la salida.
+R05,1,Pintura desgastada; vidrio rayado.
+R05,2,Cerrojo que no funciona; un vidrio rajado.
+R05,3,Vidrios quebrados con filos; marco dañado.
+R05,4,Ventana o vidrios a punto de caer.
+R06,1,Desgaste o manchas.
+R06,2,Grietas pequeñas; piezas flojas.
+R06,3,"Hoyos, piezas sueltas o desniveles en los que se puede tropezar."
+R06,4,Piso hundido.
+R07,1,Hojas o basura acumulada en canales.
+R07,2,Fugas en uniones; bajadas flojas.
+R07,3,Canales caídos o rotos; el agua cae sobre muros o pasillos.
+R07,4,El agua inunda aulas o debilita muros.
+R08,1,Basura o tierra acumulada.
+R08,2,Grietas pequeñas; el agua corre lento.
+R08,3,Tramos rotos; se encharca el área.
+R08,4,El agua socava pisos o muros.
+R09,1,Pintura desgastada o sucia.
+R09,2,Pintura descascarada en partes.
+R09,3,Pintura descascarada en la mayor parte; humedad con hongos.
+R09,4,Hongos extendidos que afectan la salud de quienes usan el ambiente.
+R10,1,Manchas o sarro; asiento o tapadera dañada.
+R10,2,La descarga falla a veces; fuga pequeña.
+R10,3,"Inodoro sin descarga, tapado o quebrado; sin puerta o sin privacidad."
+R10,4,Aguas negras desbordadas; ningún sanitario funciona para la cantidad de estudiantes.
+R11,1,Pintura o piso de los escalones desgastado.
+R11,2,Escalones despostillados; baranda con óxido.
+R11,3,Baranda floja o con tramos faltantes; escalón quebrado.
+R11,4,Baranda o escalones a punto de caer; segundo nivel sin baranda.
+R12,1,Pintura desgastada u óxido superficial.
+R12,2,Cierra con dificultad; bisagras flojas.
+R12,3,No cierra o no tiene candado; lámina rota.
+R12,4,Portón a punto de caer.
+R13,1,Sarro o juntas sucias.
+R13,2,Algunas piezas rajadas o flojas.
+R13,3,Varias piezas caídas o con filos.
+R13,4,Azulejo desprendido con riesgo de herir.
+R14,1,Drenaje lento en algún punto.
+R14,2,Fugas pequeñas en tuberías visibles.
+R14,3,Drenajes tapados o fugas que dejan sin agua parte de la escuela.
+R14,4,Aguas negras expuestas o sin agua en la escuela.
+R15,1,Pintura desgastada.
+R15,2,Malla con óxido; portón que cierra con dificultad.
+R15,3,Tramos rotos o portón sin cierre; entran personas o animales.
+R15,4,Muro perimetral inclinado o con riesgo de caer.
+R16,1,Basura o maleza.
+R16,2,Baches pequeños.
+R16,3,"Baches grandes, charcos permanentes o hierros salientes."
+R16,4,Hoyos profundos o desniveles peligrosos.
+R17,1,Tapaderas de tomacorrientes o interruptores rotas o faltantes.
+R17,2,Tomacorrientes o interruptores que no funcionan; cables sin entubar en lugares altos.
+R17,3,Cables expuestos al alcance de los niños; empalmes con cinta; tablero sin tapadera.
+R17,4,"Chispas, olor a quemado, cables pelados o mojados; flipones que se disparan seguido."
+R18,1,Depósito sucio por fuera.
+R18,2,Fuga pequeña en una tubería visible.
+R18,3,Depósito sin tapa o rajado; fugas que dejan sin agua parte de la escuela.
+R18,4,La escuela no tiene agua o el agua está contaminada.
+R20,1,Desgaste o manchas de hollín.
+R20,2,Estufa o pila con fugas o piezas flojas.
+R20,3,Estufa o chimenea que no funciona; humo dentro del ambiente.
+R20,4,Riesgo de incendio o de quemaduras.
+R21,1,Fisuras finas en el repello.
+R21,2,Repello caído en partes; humedad.
+R21,3,Repello desprendido en áreas grandes.
+R21,4,Grietas que atraviesan el muro (requiere evaluación técnica).
+R22,1,Manchas de humedad o vegetación.
+R22,2,Grietas pequeñas; drenajes tapados.
+R22,3,Grietas abiertas o desplazamiento visible.
+R22,4,Muro inclinado o con riesgo de colapso.
+D01,1,Desgaste o suciedad; funciona.
+D01,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D01,3,No funciona o representa un riesgo para quienes lo usan.
+D01,4,Riesgo grave de accidente o colapso; no debe usarse.
+D02,1,Desgaste o suciedad; funciona.
+D02,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D02,3,No funciona o representa un riesgo para quienes lo usan.
+D02,4,Riesgo grave de accidente o colapso; no debe usarse.
+D03,1,Desgaste o suciedad; funciona.
+D03,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D03,3,No funciona o representa un riesgo para quienes lo usan.
+D03,4,Riesgo grave de accidente o colapso; no debe usarse.
+D04,1,Desgaste o suciedad; funciona.
+D04,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D04,3,No funciona o representa un riesgo para quienes lo usan.
+D04,4,Riesgo grave de accidente o colapso; no debe usarse.
+D05,1,Desgaste o suciedad; funciona.
+D05,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D05,3,No funciona o representa un riesgo para quienes lo usan.
+D05,4,Riesgo grave de accidente o colapso; no debe usarse.
+D06,1,Desgaste o suciedad; funciona.
+D06,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D06,3,No funciona o representa un riesgo para quienes lo usan.
+D06,4,Riesgo grave de accidente o colapso; no debe usarse.
+D07,1,Desgaste o suciedad; funciona.
+D07,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D07,3,No funciona o representa un riesgo para quienes lo usan.
+D07,4,Riesgo grave de accidente o colapso; no debe usarse.
+D08,1,Desgaste o suciedad; funciona.
+D08,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D08,3,No funciona o representa un riesgo para quienes lo usan.
+D08,4,Riesgo grave de accidente o colapso; no debe usarse.
+D09,1,Desgaste o suciedad; funciona.
+D09,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D09,3,No funciona o representa un riesgo para quienes lo usan.
+D09,4,Riesgo grave de accidente o colapso; no debe usarse.
+D10,1,Desgaste o suciedad; funciona.
+D10,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D10,3,No funciona o representa un riesgo para quienes lo usan.
+D10,4,Riesgo grave de accidente o colapso; no debe usarse.
+D11,1,Desgaste o suciedad; funciona.
+D11,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D11,3,No funciona o representa un riesgo para quienes lo usan.
+D11,4,Riesgo grave de accidente o colapso; no debe usarse.
+D12,1,Desgaste o suciedad; funciona.
+D12,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D12,3,No funciona o representa un riesgo para quienes lo usan.
+D12,4,Riesgo grave de accidente o colapso; no debe usarse.
+D13,1,Desgaste o suciedad; funciona.
+D13,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D13,3,No funciona o representa un riesgo para quienes lo usan.
+D13,4,Riesgo grave de accidente o colapso; no debe usarse.
+D14,1,Desgaste o suciedad; funciona.
+D14,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D14,3,No funciona o representa un riesgo para quienes lo usan.
+D14,4,Riesgo grave de accidente o colapso; no debe usarse.
+D15,1,Desgaste o suciedad; funciona.
+D15,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D15,3,No funciona o representa un riesgo para quienes lo usan.
+D15,4,Riesgo grave de accidente o colapso; no debe usarse.
+D16,1,Desgaste o suciedad; funciona.
+D16,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D16,3,No funciona o representa un riesgo para quienes lo usan.
+D16,4,Riesgo grave de accidente o colapso; no debe usarse.
+D17,1,Desgaste o suciedad; funciona.
+D17,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D17,3,No funciona o representa un riesgo para quienes lo usan.
+D17,4,Riesgo grave de accidente o colapso; no debe usarse.
+D18,1,Desgaste o suciedad; funciona.
+D18,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D18,3,No funciona o representa un riesgo para quienes lo usan.
+D18,4,Riesgo grave de accidente o colapso; no debe usarse.
+D20,1,Desgaste o suciedad; funciona.
+D20,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D20,3,No funciona o representa un riesgo para quienes lo usan.
+D20,4,Riesgo grave de accidente o colapso; no debe usarse.
+D21,1,Desgaste o suciedad; funciona.
+D21,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D21,3,No funciona o representa un riesgo para quienes lo usan.
+D21,4,Riesgo grave de accidente o colapso; no debe usarse.
+D22,1,Desgaste o suciedad; funciona.
+D22,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D22,3,No funciona o representa un riesgo para quienes lo usan.
+D22,4,Riesgo grave de accidente o colapso; no debe usarse.
+D23,1,Desgaste o suciedad; funciona.
+D23,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D23,3,No funciona o representa un riesgo para quienes lo usan.
+D23,4,Riesgo grave de accidente o colapso; no debe usarse.
+D24,1,Desgaste o suciedad; funciona.
+D24,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D24,3,No funciona o representa un riesgo para quienes lo usan.
+D24,4,Riesgo grave de accidente o colapso; no debe usarse.
+D25,1,Desgaste o suciedad; funciona.
+D25,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D25,3,No funciona o representa un riesgo para quienes lo usan.
+D25,4,Riesgo grave de accidente o colapso; no debe usarse.
+D26,1,Desgaste o suciedad; funciona.
+D26,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D26,3,No funciona o representa un riesgo para quienes lo usan.
+D26,4,Riesgo grave de accidente o colapso; no debe usarse.
+D27,1,Desgaste o suciedad; funciona.
+D27,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D27,3,No funciona o representa un riesgo para quienes lo usan.
+D27,4,Riesgo grave de accidente o colapso; no debe usarse.
+D28,1,Desgaste o suciedad; funciona.
+D28,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D28,3,No funciona o representa un riesgo para quienes lo usan.
+D28,4,Riesgo grave de accidente o colapso; no debe usarse.
+D29,1,Desgaste o suciedad; funciona.
+D29,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D29,3,No funciona o representa un riesgo para quienes lo usan.
+D29,4,Riesgo grave de accidente o colapso; no debe usarse.
+D30,1,Desgaste o suciedad; funciona.
+D30,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D30,3,No funciona o representa un riesgo para quienes lo usan.
+D30,4,Riesgo grave de accidente o colapso; no debe usarse.
+D31,1,Desgaste o suciedad; funciona.
+D31,2,Daños puntuales; funciona con limitaciones o el daño avanza.
+D31,3,No funciona o representa un riesgo para quienes lo usan.
+D31,4,Riesgo grave de accidente o colapso; no debe usarse.

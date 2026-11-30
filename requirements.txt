@@ -1,0 +1,2 @@
+# La aplicación, su armado y el servidor de solicitudes usan solo la biblioteca estándar de Python (3.9 o más nuevo).
+# No hay dependencias que instalar para usarla. Para rehacer los datos, ver requirements-herramientas.txt.

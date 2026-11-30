@@ -1,0 +1,3 @@
+# Solo para rehacer datos de partida (no hacen falta para usar la aplicación):
+openpyxl>=3.1      # herramientas/armar_padron.py (padrón desde el Excel de matrícula del MINEDUC)
+Pillow>=10         # ejemplos/bandeja/armar_ejemplos.py (fotos de las solicitudes de ejemplo)
